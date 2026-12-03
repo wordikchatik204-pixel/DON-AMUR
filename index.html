@@ -1,0 +1,250 @@
+﻿
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#fff9f8">
+
+    <title>DON AMUR — Цветы с любовью</title>
+    <meta name="description" content="DON AMUR — цветочный бутик. Роскошные букеты роз и доставка цветов. Цветы, которые говорят о любви.">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="DON AMUR — Цветы с любовью 🌹">
+<meta property="og:description" content="Цветы, которые говорят о любви. Выбирайте красивые букеты для самых важных моментов.">
+<meta property="og:image" content="card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:site_name" content="DON AMUR">
+<meta name="twitter:card" content="summary_large_image">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="#" class="logo">DON <span>AMUR</span></a>
+
+        <nav class="navigation">
+            <a href="#catalog">Каталог</a>
+            <a href="#about">О нас</a>
+            <a href="#delivery">Доставка</a>
+        </nav>
+
+        <button class="cart-button" id="cartButton">
+            Корзина <span id="cartCount">0</span>
+        </button>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">ЦВЕТЫ, КОТОРЫЕ ГОВОРЯТ ЗА ВАС</p>
+                <h1>Дарите<br><span>любовь</span></h1>
+                <p class="hero-description">
+                    Красивые букеты для самых важных моментов.
+                </p>
+                <a href="#catalog" class="primary-button">
+                    Смотреть каталог
+                </a>
+            </div>
+
+            <div class="hero-image">
+                <img src="images/hero-roses.jpg" alt="Букет роз">
+            </div>
+        </section>
+
+        <section class="categories">
+            <div class="section-heading">
+                <p class="eyebrow">НАШ АССОРТИМЕНТ</p>
+                <h2>Выберите свои цветы</h2>
+            </div>
+
+            <div class="category-list">
+                <a href="#catalog" class="category-item">Розы</a>
+                <a href="#catalog" class="category-item">Пионы</a>
+                <a href="#catalog" class="category-item">Тюльпаны</a>
+                <a href="#catalog" class="category-item">Авторские букеты</a>
+            </div>
+        </section>
+
+        <section class="catalog" id="catalog">
+            <div class="section-heading">
+                <p class="eyebrow">DON AMUR COLLECTION</p>
+                <h2>Популярные букеты</h2>
+            </div>
+
+            <div class="catalog-grid">
+
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="images/roses-red.jpg" alt="Красные розы">
+                    </div>
+                    <div class="product-info">
+                        <h3>Красные розы</h3>
+                        <p>Букет из 15 роз</p>
+                        <div class="product-bottom">
+                            <strong>2 500 ₽</strong>
+                            <button class="add-to-cart" data-product="Красные розы" data-price="2500">
+                                Заказать
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="images/roses-pink.jpg" alt="Розовые розы">
+                    </div>
+                    <div class="product-info">
+                        <h3>Нежность</h3>
+                        <p>Букет из 25 роз</p>
+                        <div class="product-bottom">
+                            <strong>3 900 ₽</strong>
+                            <button class="add-to-cart" data-product="Нежность" data-price="3900">
+                                Заказать
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="images/roses-white.jpg" alt="Белые розы">
+                    </div>
+                    <div class="product-info">
+                        <h3>Белое облако</h3>
+                        <p>Букет из 19 роз</p>
+                        <div class="product-bottom">
+                            <strong>3 200 ₽</strong>
+                            <button class="add-to-cart" data-product="Белое облако" data-price="3200">
+                                Заказать
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <p class="eyebrow">С ЛЮБОВЬЮ К КАЖДОМУ БУКЕТУ</p>
+            <h2>Особенные цветы<br>для особенных людей</h2>
+        </section>
+
+        <section class="delivery" id="delivery">
+            <h2>Доставка цветов</h2>
+            <p>Подготовим букет и поможем организовать доставку.</p>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <a href="#" class="logo">DON <span>AMUR</span></a>
+        <p>Цветы с любовью.</p>
+    </footer>
+
+
+    <!-- МОДАЛЬНОЕ ОКНО АКЦИИ -->
+
+    <div class="modal-overlay" id="promoModal">
+        <div class="modal promo-modal">
+            <button class="modal-close" data-close="promoModal">×</button>
+
+            <p class="eyebrow">АКЦИЯ СЕГОДНЯ</p>
+
+            <div class="promo-image">
+                <img src="roz.png" alt="Пять красных роз">
+            </div>
+
+            <h2>5 красных роз</h2>
+            <p class="promo-description">Специальное предложение только сегодня</p>
+
+            <div class="promo-prices">
+                <span class="old-price">2 500 ₽</span>
+                <strong>750 ₽</strong>
+            </div>
+
+            <span class="discount">СКИДКА 70%</span>
+
+            <button class="primary-button" id="promoOrderButton">
+                Заказать
+            </button>
+<a class="google-promo-button"
+   href="https://flowers-dn.com/product-category/rozy/"
+   target="_blank"
+   rel="noopener noreferrer">
+   Вернуться на сайт ↗
+</a>
+        </div>
+    </div>
+
+
+    <!-- ВЫБОР СПОСОБА СВЯЗИ -->
+
+    <div class="modal-overlay" id="providerModal">
+        <div class="modal provider-modal">
+            <button class="modal-close" data-close="providerModal">×</button>
+
+            <p class="eyebrow">DON AMUR</p>
+            <h2>Связаться с нами</h2>
+            <p>Выберите удобный способ связи для оформления заказа.</p>
+
+            <div class="provider-list">
+
+                <button class="provider-option" data-provider="mail">
+                    <span class="provider-icon mail-icon">M</span>
+                    <span>Mail.ru</span>
+                    <span class="provider-arrow">›</span>
+                </button>
+
+                <button class="provider-option" data-provider="vk">
+                    <span class="provider-icon vk-icon">VK</span>
+                    <span>ВКонтакте</span>
+                    <span class="provider-arrow">›</span>
+                </button>
+
+                <button class="provider-option" data-provider="telegram">
+                    <span class="provider-icon telegram-icon">✈</span>
+                    <span>Telegram</span>
+                    <span class="provider-arrow">›</span>
+                </button>
+
+                <button class="provider-option" data-provider="phone">
+                    <span class="provider-icon phone-icon">☎</span>
+                    <span>Телефон</span>
+                    <span class="provider-arrow">›</span>
+                </button>
+
+            </div>
+        </div>
+    </div>
+
+
+    <!-- КОРЗИНА -->
+
+    <div class="modal-overlay" id="cartModal">
+        <div class="modal cart-modal">
+            <button class="modal-close" data-close="cartModal">×</button>
+            <h2>Ваша корзина</h2>
+            <div id="cartItems">
+                <p>Корзина пока пуста</p>
+            </div>
+            <div class="cart-total">
+                Итого: <strong id="cartTotal">0 ₽</strong>
+            </div>
+            <button class="primary-button" id="checkoutButton">
+                Продолжить
+            </button>
+        </div>
+    </div>
+
+
+    <script src="app.js"></script>
+
+</body>
+</html>
+
+
+
